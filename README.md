@@ -17,7 +17,7 @@ Traditional tierlist sites are often cluttered with ads and slow to load. This p
 - **Customizable Tiers**: Add, remove, or rename tiers (S, A, B, C, D) on the fly.
 - **Mobile Optimized**: Fully responsive design that works perfectly on phones and tablets.
 - **Quick Export**: Save your creations as high-quality images to share on Discord, Reddit, or Twitter.
-- **Modern Aesthetics**: Sleek, dark-mode inspired Minecraft theme for better immersion.
+- **Modern Aesthetics**: Sleek, dark-mode inspired Minecraft theme for better immersion...
 
 ## 🛠 Project Tech Stack
 
