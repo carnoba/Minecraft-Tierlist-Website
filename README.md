@@ -1,4 +1,4 @@
-# 🛠️ Minecraft Ultimate Tierlist Builder
+# Minecraft Tier List Builder
 
 [![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://github.com/carnoba/Minecraft-Tierlist-Website)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
@@ -11,7 +11,7 @@ A high-performance, interactive web application specifically engineered for the 
 
 Traditional tierlist sites are often cluttered with ads and slow to load. This project focuses on **pure speed** and **intuitive UX**, ensuring that creators can focus on their rankings without distractions.
 
-## ✨ Premium Features
+## Features
 
 - **Dynamic Drag & Drop**: Smooth, responsive interface for effortless item placement.
 - **Customizable Tiers**: Add, remove, or rename tiers (S, A, B, C, D) on the fly.
@@ -49,7 +49,7 @@ Traditional tierlist sites are often cluttered with ads and slow to load. This p
 
 ## 🤝 Contributing
 
-Have a feature request or want to optimize the code? Fork the repo and submit a PR. Let's make the best Minecraft tool together!
+Have a feature request or want to optimize the code? Fork the repo and submit a PR. Contributions and issue reports are welcome.
 
 ## ⭐ Give it a Star!
 
